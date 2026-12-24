@@ -27,7 +27,7 @@ ARG MONITOR_COMMIT=3757243a097281bf40c4ef512a6d7c89e6b05295
 # byte-identical to the PyPI distribution of the same version (verified
 # 2026-10-04), so the dependency is taken from PyPI and Renovate can track it.
 # renovate: datasource=pypi depName=hyundai-kia-connect-api
-ARG API_VERSION=4.40.0
+ARG API_VERSION=5.8.0
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates curl patch \
